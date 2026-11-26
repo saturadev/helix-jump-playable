@@ -1,0 +1,329 @@
+{
+ "screen": [
+  1920,
+  1080
+ ],
+ "settleMax": 1,
+ "finalWait": 30,
+ "deadline": 300,
+ "probes": [
+  {
+   "type": "UnityEngine.Rigidbody",
+   "members": [
+    "position",
+    "linearVelocity"
+   ]
+  },
+  {
+   "type": "BallControll",
+   "members": [
+    "_canJump"
+   ]
+  },
+  {
+   "type": "ScreenControl",
+   "members": [
+    "transform.eulerAngles",
+    "_rotationVelocity",
+    "_dragged"
+   ]
+  },
+  {
+   "type": "UnityEngine.Camera",
+   "members": [
+    "pixelWidth",
+    "pixelHeight",
+    "transform.position"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "scene": "SampleScene",
+   "seed": 1,
+   "steps": [
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "tap",
+     "from": [
+      -0.2,
+      6.8,
+      -0.24
+     ]
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "drag",
+     "from": [
+      -0.2,
+      6.8,
+      -0.24
+     ],
+     "to": [
+      6.92,
+      6.8,
+      -0.24
+     ],
+     "frames": 30
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "drag",
+     "from": [
+      -0.2,
+      6.8,
+      -0.24
+     ],
+     "to": [
+      6.92,
+      6.8,
+      -0.24
+     ],
+     "frames": 30
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "drag",
+     "from": [
+      -0.2,
+      1.6,
+      -0.24
+     ],
+     "to": [
+      -3.32,
+      1.6,
+      -0.24
+     ],
+     "frames": 14
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "hold",
+     "from": [
+      0.2,
+      -3.4,
+      -0.24
+     ],
+     "frames": 12
+    },
+    {
+     "kind": "drag",
+     "from": [
+      -0.2,
+      -3.4,
+      -0.24
+     ],
+     "to": [
+      2.77,
+      -3.4,
+      -0.24
+     ],
+     "frames": 14
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    },
+    {
+     "kind": "wait",
+     "frames": 10
+    }
+   ]
+  }
+ ]
+}

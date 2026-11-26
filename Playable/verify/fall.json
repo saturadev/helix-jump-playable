@@ -1,0 +1,448 @@
+{
+ "screen": [
+  1920,
+  1080
+ ],
+ "settleMax": 1,
+ "finalWait": 30,
+ "deadline": 300,
+ "probes": [
+  {
+   "type": "UnityEngine.Rigidbody",
+   "members": [
+    "position",
+    "linearVelocity"
+   ]
+  },
+  {
+   "type": "BallControll",
+   "members": [
+    "_canJump"
+   ]
+  },
+  {
+   "type": "ScreenControl",
+   "members": [
+    "transform.eulerAngles",
+    "_rotationVelocity",
+    "_dragged"
+   ]
+  },
+  {
+   "type": "UnityEngine.Camera",
+   "members": [
+    "pixelWidth",
+    "pixelHeight",
+    "transform.position"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "scene": "SampleScene",
+   "seed": 1,
+   "steps": [
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    },
+    {
+     "kind": "wait",
+     "frames": 1
+    }
+   ]
+  }
+ ]
+}

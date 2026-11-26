@@ -1,0 +1,69 @@
+{
+  "name": "helix-jump",
+  "title": "Helix Jump",
+  "scenes": [
+    "Assets/Scenes/SampleScene.unity"
+  ],
+  "startScene": "SampleScene",
+  "extraSprites": [],
+  "atlasMaxSize": 2048,
+  "atlasPadding": 2,
+  "spriteScale": 1,
+  "webpQuality": 85,
+  "budget": 5000000,
+  "entry": "game/main.js",
+  "stage": {
+    "width": 9,
+    "height": 16,
+    "maxPixelHeight": 1920,
+    "background": "#0b0d12"
+  },
+  "overrides": [
+    {
+      "path": "Canvas",
+      "set": {
+        "activeSelf": false
+      }
+    }
+  ],
+  "cta": {
+    "label": "Get Satura Space",
+    "url": "https://saturaspace.com/playables",
+    "bottom": 5
+  },
+  "hint": {
+    "text": "Drag to turn the tower",
+    "bottom": 15
+  },
+  "endCard": {
+    "winTitle": "You made it!",
+    "loseTitle": "Ouch!",
+    "subtitle": "A real Unity 3D game, running without the Unity runtime.",
+    "playAgain": "Play again",
+    "delayWin": 0.8,
+    "delayLose": 0.8,
+    "afterMoves": 0,
+    "afterSeconds": 0
+  },
+  "networks": [
+    "applovin",
+    "unity",
+    "ironsource",
+    "mintegral",
+    "google",
+    "meta",
+    "tiktok"
+  ],
+  "storeUrl": {
+    "ios": "",
+    "android": ""
+  },
+  "meshes": {
+    "decimate": 0.5,
+    "minTriangles": 64
+  },
+  "textures": {
+    "maxSize": 256,
+    "quality": 80
+  }
+}
